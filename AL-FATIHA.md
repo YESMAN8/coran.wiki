@@ -1,4 +1,12 @@
-![t](https://www.google.com/search?q=sourate+al+fatiha&&tbm=isch&ved=2ahUKEwi0oemCsJWAAxUanCcCHR1pAuMQ2-cCegQIABAA&oq=sourate+&gs_lcp=CgNpbWcQARgFMgcIABCKBRBDMgcIABCKBRBDMgcIABCKBRBDMgcIABCKBRBDMgoIABCKBRCxAxBDMggIABCABBCxAzILCAAQgAQQsQMQgwEyBwgAEIoFEEMyBwgAEIoFEEMyBwgAEIoFEEM6BAgjECc6BwgjEOoCECc6CAgAELEDEIMBOgUIABCABFCDBljgOmCJRWgBcAB4BIABvQKIAacckgEINC4xOC4zLjGYAQCgAQGqAQtnd3Mtd2l6LWltZ7ABCsABAQ&sclient=img&ei=sQK1ZPSEJJq4nsEPndKJmA4&bih=463&biw=901&rlz=1C1VDKB_frFR1066FR1066#imgrc=KaqIq2Q5nt1a5M)
+<a herf="http://www.traductionFatihaenFrançais.com"></a>
+<p align="lift"><font size="7">
+<size="#FFFFFF>1sourate </p>
+<p align="center">AL FATIHA</p>
+<p align="center">Pré-hég.n°5 7versets</p>
+<p align="center">
+<font size="4">Au nom de Dieu, le Clément le Miséricordieux 1 </p>
+<img src="image.jpg
+
  
 
 
