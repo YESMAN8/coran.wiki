@@ -21,5 +21,4 @@
 <p align="rigt" size="10pt">"</p>
 <p align="rigt" size="10pt">"</p>
 <p align="rigt" size="10pt">"</p>
-<p align="rigt" size="10pt">"</p>
 <p align="center" size="10pt">AL-BAQARA</p>
