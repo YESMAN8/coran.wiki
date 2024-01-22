@@ -1,4 +1,4 @@
-<p align="center">  SALEM ALEYKOUM JE VOUS PRESENTE MON SITE DESSUS. VOUS POURREZ LIRE LE CORAN EN LIGNE AVEC LA TRADUCTION FRANCAISE</p>
+<p align="center" face="aptos black">  SALEM ALEYKOUM JE VOUS PRESENTE MON SITE DESSUS. VOUS POURREZ LIRE LE CORAN EN LIGNE AVEC LA TRADUCTION FRANCAISE</p>
 
 ![images](https://github.com/YESMAN8/coran/assets/139722914/5397a3a4-f794-42c4-b594-21137f3b4e30)
 
@@ -22,3 +22,4 @@
 <p align="rigt" size="10pt">"</p>
 <p align="rigt" size="10pt">"</p>
 <p align="center" size="10pt">AL-BAQARA</p>
+
